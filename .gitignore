@@ -26,3 +26,8 @@ client/.cache/
 .DS_Store
 Thumbs.db
 .vscode/
+
+
+# Server
+server/dist/
+*.db

@@ -29,8 +29,8 @@ const JobDetailsPage = () => {
         try {
             const result = await submitApplication(applicationData);
             setSubmitMessage(result.message || 'Application submitted successfully.');
-        } catch {
-            setSubmitMessage('Could not submit right now. Your details were saved locally.');
+        } catch (error) {
+            setSubmitMessage(error.message);
         }
     };
 

@@ -1,0 +1,2042 @@
+[
+ {
+  "id": "1",
+  "title": "Frontend Developer",
+  "description": "Build and maintain user interfaces with React and TypeScript.",
+  "location": "Remote",
+  "jobType": "full-time",
+  "company": "PixelCraft Labs",
+  "postedDate": "2026-03-20",
+  "salary": "$90,000 - $110,000"
+ },
+ {
+  "id": "2",
+  "title": "Backend Engineer",
+  "description": "Design robust APIs and data services using Node.js.",
+  "location": "Banglore",
+  "jobType": "full-time",
+  "company": "CoreStack Systems",
+  "postedDate": "2026-03-19",
+  "salary": "$95,000 - $120,000"
+ },
+ {
+  "id": "3",
+  "title": "UI/UX Intern",
+  "description": "Assist with interface design, prototyping, and user testing.",
+  "location": "Delhi",
+  "jobType": "internship",
+  "company": "Lumen Studio",
+  "postedDate": "2026-03-18",
+  "salary": "$15,000 - $25,000"
+ },
+ {
+  "id": "4",
+  "title": "QA Automation Specialist",
+  "description": "Create and maintain automated test suites for web apps.",
+  "location": "Remote",
+  "jobType": "contract",
+  "company": "ShipFast Tech",
+  "postedDate": "2026-03-17",
+  "salary": "$70,000 - $90,000"
+ },
+ {
+  "id": "5",
+  "title": "Frontend Engineer",
+  "description": "Join Northstar Digital as a Frontend Engineer to build impactful products with cross-functional teams.",
+  "location": "Remote",
+  "jobType": "full-time",
+  "company": "Northstar Digital",
+  "postedDate": "2026-02-01",
+  "salary": "$60,000 - $80,000"
+ },
+ {
+  "id": "6",
+  "title": "Backend Developer",
+  "description": "Join BlueOrbit Labs as a Backend Developer to build impactful products with cross-functional teams.",
+  "location": "Banglore",
+  "jobType": "part-time",
+  "company": "BlueOrbit Labs",
+  "postedDate": "2026-02-02",
+  "salary": "$70,000 - $95,000"
+ },
+ {
+  "id": "7",
+  "title": "Full Stack Engineer",
+  "description": "Join QuantumHive as a Full Stack Engineer to build impactful products with cross-functional teams.",
+  "location": "Delhi",
+  "jobType": "contract",
+  "company": "QuantumHive",
+  "postedDate": "2026-02-03",
+  "salary": "$80,000 - $105,000"
+ },
+ {
+  "id": "8",
+  "title": "DevOps Engineer",
+  "description": "Join NimbusWorks as a DevOps Engineer to build impactful products with cross-functional teams.",
+  "location": "Mumbai",
+  "jobType": "internship",
+  "company": "NimbusWorks",
+  "postedDate": "2026-02-04",
+  "salary": "$90,000 - $120,000"
+ },
+ {
+  "id": "9",
+  "title": "QA Automation Engineer",
+  "description": "Join DeltaForge as a QA Automation Engineer to build impactful products with cross-functional teams.",
+  "location": "Pune",
+  "jobType": "full-time",
+  "company": "DeltaForge",
+  "postedDate": "2026-02-05",
+  "salary": "$100,000 - $130,000"
+ },
+ {
+  "id": "10",
+  "title": "Product Designer",
+  "description": "Join Peakline Systems as a Product Designer to build impactful products with cross-functional teams.",
+  "location": "Hyderabad",
+  "jobType": "part-time",
+  "company": "Peakline Systems",
+  "postedDate": "2026-02-06",
+  "salary": "$110,000 - $145,000"
+ },
+ {
+  "id": "11",
+  "title": "Data Analyst",
+  "description": "Join NovaGrid as a Data Analyst to build impactful products with cross-functional teams.",
+  "location": "Chennai",
+  "jobType": "contract",
+  "company": "NovaGrid",
+  "postedDate": "2026-02-07",
+  "salary": "$120,000 - $160,000"
+ },
+ {
+  "id": "12",
+  "title": "Data Engineer",
+  "description": "Join Orbitlane Tech as a Data Engineer to build impactful products with cross-functional teams.",
+  "location": "Noida",
+  "jobType": "internship",
+  "company": "Orbitlane Tech",
+  "postedDate": "2026-02-08",
+  "salary": "$130,000 - $175,000"
+ },
+ {
+  "id": "13",
+  "title": "Cloud Engineer",
+  "description": "Join CrestPoint as a Cloud Engineer to build impactful products with cross-functional teams.",
+  "location": "Gurgaon",
+  "jobType": "full-time",
+  "company": "CrestPoint",
+  "postedDate": "2026-02-09",
+  "salary": "$140,000 - $190,000"
+ },
+ {
+  "id": "14",
+  "title": "Mobile App Developer",
+  "description": "Join AtlasSpring as a Mobile App Developer to build impactful products with cross-functional teams.",
+  "location": "Kolkata",
+  "jobType": "part-time",
+  "company": "AtlasSpring",
+  "postedDate": "2026-02-10",
+  "salary": "$150,000 - $210,000"
+ },
+ {
+  "id": "15",
+  "title": "SRE Engineer",
+  "description": "Join FuturaSoft as a SRE Engineer to build impactful products with cross-functional teams.",
+  "location": "Remote",
+  "jobType": "contract",
+  "company": "FuturaSoft",
+  "postedDate": "2026-02-11",
+  "salary": "$60,000 - $80,000"
+ },
+ {
+  "id": "16",
+  "title": "Technical Writer",
+  "description": "Join BoldByte as a Technical Writer to build impactful products with cross-functional teams.",
+  "location": "Banglore",
+  "jobType": "internship",
+  "company": "BoldByte",
+  "postedDate": "2026-02-12",
+  "salary": "$70,000 - $95,000"
+ },
+ {
+  "id": "17",
+  "title": "Platform Engineer",
+  "description": "Join Skyline Logic as a Platform Engineer to build impactful products with cross-functional teams.",
+  "location": "Delhi",
+  "jobType": "full-time",
+  "company": "Skyline Logic",
+  "postedDate": "2026-02-13",
+  "salary": "$80,000 - $105,000"
+ },
+ {
+  "id": "18",
+  "title": "Machine Learning Engineer",
+  "description": "Join HexaFlow as a Machine Learning Engineer to build impactful products with cross-functional teams.",
+  "location": "Mumbai",
+  "jobType": "part-time",
+  "company": "HexaFlow",
+  "postedDate": "2026-02-14",
+  "salary": "$90,000 - $120,000"
+ },
+ {
+  "id": "19",
+  "title": "Security Analyst",
+  "description": "Join PulseBridge as a Security Analyst to build impactful products with cross-functional teams.",
+  "location": "Pune",
+  "jobType": "contract",
+  "company": "PulseBridge",
+  "postedDate": "2026-02-15",
+  "salary": "$100,000 - $130,000"
+ },
+ {
+  "id": "20",
+  "title": "Business Analyst",
+  "description": "Join SonicLayer as a Business Analyst to build impactful products with cross-functional teams.",
+  "location": "Hyderabad",
+  "jobType": "internship",
+  "company": "SonicLayer",
+  "postedDate": "2026-02-16",
+  "salary": "$110,000 - $145,000"
+ },
+ {
+  "id": "21",
+  "title": "Growth Marketer",
+  "description": "Join RapidMint as a Growth Marketer to build impactful products with cross-functional teams.",
+  "location": "Chennai",
+  "jobType": "full-time",
+  "company": "RapidMint",
+  "postedDate": "2026-02-17",
+  "salary": "$120,000 - $160,000"
+ },
+ {
+  "id": "22",
+  "title": "Product Manager",
+  "description": "Join MosaicEdge as a Product Manager to build impactful products with cross-functional teams.",
+  "location": "Noida",
+  "jobType": "part-time",
+  "company": "MosaicEdge",
+  "postedDate": "2026-02-18",
+  "salary": "$130,000 - $175,000"
+ },
+ {
+  "id": "23",
+  "title": "Engineering Manager",
+  "description": "Join BrightTrail as a Engineering Manager to build impactful products with cross-functional teams.",
+  "location": "Gurgaon",
+  "jobType": "contract",
+  "company": "BrightTrail",
+  "postedDate": "2026-02-19",
+  "salary": "$140,000 - $190,000"
+ },
+ {
+  "id": "24",
+  "title": "Support Engineer",
+  "description": "Join CodeHarbor as a Support Engineer to build impactful products with cross-functional teams.",
+  "location": "Kolkata",
+  "jobType": "internship",
+  "company": "CodeHarbor",
+  "postedDate": "2026-02-20",
+  "salary": "$150,000 - $210,000"
+ },
+ {
+  "id": "25",
+  "title": "Frontend Engineer",
+  "description": "Join Northstar Digital as a Frontend Engineer to build impactful products with cross-functional teams.",
+  "location": "Remote",
+  "jobType": "full-time",
+  "company": "Northstar Digital",
+  "postedDate": "2026-02-21",
+  "salary": "$60,000 - $80,000"
+ },
+ {
+  "id": "26",
+  "title": "Backend Developer",
+  "description": "Join BlueOrbit Labs as a Backend Developer to build impactful products with cross-functional teams.",
+  "location": "Banglore",
+  "jobType": "part-time",
+  "company": "BlueOrbit Labs",
+  "postedDate": "2026-02-22",
+  "salary": "$70,000 - $95,000"
+ },
+ {
+  "id": "27",
+  "title": "Full Stack Engineer",
+  "description": "Join QuantumHive as a Full Stack Engineer to build impactful products with cross-functional teams.",
+  "location": "Delhi",
+  "jobType": "contract",
+  "company": "QuantumHive",
+  "postedDate": "2026-02-23",
+  "salary": "$80,000 - $105,000"
+ },
+ {
+  "id": "28",
+  "title": "DevOps Engineer",
+  "description": "Join NimbusWorks as a DevOps Engineer to build impactful products with cross-functional teams.",
+  "location": "Mumbai",
+  "jobType": "internship",
+  "company": "NimbusWorks",
+  "postedDate": "2026-02-24",
+  "salary": "$90,000 - $120,000"
+ },
+ {
+  "id": "29",
+  "title": "QA Automation Engineer",
+  "description": "Join DeltaForge as a QA Automation Engineer to build impactful products with cross-functional teams.",
+  "location": "Pune",
+  "jobType": "full-time",
+  "company": "DeltaForge",
+  "postedDate": "2026-02-25",
+  "salary": "$100,000 - $130,000"
+ },
+ {
+  "id": "30",
+  "title": "Product Designer",
+  "description": "Join Peakline Systems as a Product Designer to build impactful products with cross-functional teams.",
+  "location": "Hyderabad",
+  "jobType": "part-time",
+  "company": "Peakline Systems",
+  "postedDate": "2026-02-26",
+  "salary": "$110,000 - $145,000"
+ },
+ {
+  "id": "31",
+  "title": "Data Analyst",
+  "description": "Join NovaGrid as a Data Analyst to build impactful products with cross-functional teams.",
+  "location": "Chennai",
+  "jobType": "contract",
+  "company": "NovaGrid",
+  "postedDate": "2026-02-27",
+  "salary": "$120,000 - $160,000"
+ },
+ {
+  "id": "32",
+  "title": "Data Engineer",
+  "description": "Join Orbitlane Tech as a Data Engineer to build impactful products with cross-functional teams.",
+  "location": "Noida",
+  "jobType": "internship",
+  "company": "Orbitlane Tech",
+  "postedDate": "2026-02-28",
+  "salary": "$130,000 - $175,000"
+ },
+ {
+  "id": "33",
+  "title": "Cloud Engineer",
+  "description": "Join CrestPoint as a Cloud Engineer to build impactful products with cross-functional teams.",
+  "location": "Gurgaon",
+  "jobType": "full-time",
+  "company": "CrestPoint",
+  "postedDate": "2026-02-01",
+  "salary": "$140,000 - $190,000"
+ },
+ {
+  "id": "34",
+  "title": "Mobile App Developer",
+  "description": "Join AtlasSpring as a Mobile App Developer to build impactful products with cross-functional teams.",
+  "location": "Kolkata",
+  "jobType": "part-time",
+  "company": "AtlasSpring",
+  "postedDate": "2026-02-02",
+  "salary": "$150,000 - $210,000"
+ },
+ {
+  "id": "35",
+  "title": "SRE Engineer",
+  "description": "Join FuturaSoft as a SRE Engineer to build impactful products with cross-functional teams.",
+  "location": "Remote",
+  "jobType": "contract",
+  "company": "FuturaSoft",
+  "postedDate": "2026-02-03",
+  "salary": "$60,000 - $80,000"
+ },
+ {
+  "id": "36",
+  "title": "Technical Writer",
+  "description": "Join BoldByte as a Technical Writer to build impactful products with cross-functional teams.",
+  "location": "Banglore",
+  "jobType": "internship",
+  "company": "BoldByte",
+  "postedDate": "2026-02-04",
+  "salary": "$70,000 - $95,000"
+ },
+ {
+  "id": "37",
+  "title": "Platform Engineer",
+  "description": "Join Skyline Logic as a Platform Engineer to build impactful products with cross-functional teams.",
+  "location": "Delhi",
+  "jobType": "full-time",
+  "company": "Skyline Logic",
+  "postedDate": "2026-02-05",
+  "salary": "$80,000 - $105,000"
+ },
+ {
+  "id": "38",
+  "title": "Machine Learning Engineer",
+  "description": "Join HexaFlow as a Machine Learning Engineer to build impactful products with cross-functional teams.",
+  "location": "Mumbai",
+  "jobType": "part-time",
+  "company": "HexaFlow",
+  "postedDate": "2026-02-06",
+  "salary": "$90,000 - $120,000"
+ },
+ {
+  "id": "39",
+  "title": "Security Analyst",
+  "description": "Join PulseBridge as a Security Analyst to build impactful products with cross-functional teams.",
+  "location": "Pune",
+  "jobType": "contract",
+  "company": "PulseBridge",
+  "postedDate": "2026-02-07",
+  "salary": "$100,000 - $130,000"
+ },
+ {
+  "id": "40",
+  "title": "Business Analyst",
+  "description": "Join SonicLayer as a Business Analyst to build impactful products with cross-functional teams.",
+  "location": "Hyderabad",
+  "jobType": "internship",
+  "company": "SonicLayer",
+  "postedDate": "2026-02-08",
+  "salary": "$110,000 - $145,000"
+ },
+ {
+  "id": "41",
+  "title": "Growth Marketer",
+  "description": "Join RapidMint as a Growth Marketer to build impactful products with cross-functional teams.",
+  "location": "Chennai",
+  "jobType": "full-time",
+  "company": "RapidMint",
+  "postedDate": "2026-02-09",
+  "salary": "$120,000 - $160,000"
+ },
+ {
+  "id": "42",
+  "title": "Product Manager",
+  "description": "Join MosaicEdge as a Product Manager to build impactful products with cross-functional teams.",
+  "location": "Noida",
+  "jobType": "part-time",
+  "company": "MosaicEdge",
+  "postedDate": "2026-02-10",
+  "salary": "$130,000 - $175,000"
+ },
+ {
+  "id": "43",
+  "title": "Engineering Manager",
+  "description": "Join BrightTrail as a Engineering Manager to build impactful products with cross-functional teams.",
+  "location": "Gurgaon",
+  "jobType": "contract",
+  "company": "BrightTrail",
+  "postedDate": "2026-02-11",
+  "salary": "$140,000 - $190,000"
+ },
+ {
+  "id": "44",
+  "title": "Support Engineer",
+  "description": "Join CodeHarbor as a Support Engineer to build impactful products with cross-functional teams.",
+  "location": "Kolkata",
+  "jobType": "internship",
+  "company": "CodeHarbor",
+  "postedDate": "2026-02-12",
+  "salary": "$150,000 - $210,000"
+ },
+ {
+  "id": "45",
+  "title": "Frontend Engineer",
+  "description": "Join Northstar Digital as a Frontend Engineer to build impactful products with cross-functional teams.",
+  "location": "Remote",
+  "jobType": "full-time",
+  "company": "Northstar Digital",
+  "postedDate": "2026-02-13",
+  "salary": "$60,000 - $80,000"
+ },
+ {
+  "id": "46",
+  "title": "Backend Developer",
+  "description": "Join BlueOrbit Labs as a Backend Developer to build impactful products with cross-functional teams.",
+  "location": "Banglore",
+  "jobType": "part-time",
+  "company": "BlueOrbit Labs",
+  "postedDate": "2026-02-14",
+  "salary": "$70,000 - $95,000"
+ },
+ {
+  "id": "47",
+  "title": "Full Stack Engineer",
+  "description": "Join QuantumHive as a Full Stack Engineer to build impactful products with cross-functional teams.",
+  "location": "Delhi",
+  "jobType": "contract",
+  "company": "QuantumHive",
+  "postedDate": "2026-02-15",
+  "salary": "$80,000 - $105,000"
+ },
+ {
+  "id": "48",
+  "title": "DevOps Engineer",
+  "description": "Join NimbusWorks as a DevOps Engineer to build impactful products with cross-functional teams.",
+  "location": "Mumbai",
+  "jobType": "internship",
+  "company": "NimbusWorks",
+  "postedDate": "2026-02-16",
+  "salary": "$90,000 - $120,000"
+ },
+ {
+  "id": "49",
+  "title": "QA Automation Engineer",
+  "description": "Join DeltaForge as a QA Automation Engineer to build impactful products with cross-functional teams.",
+  "location": "Pune",
+  "jobType": "full-time",
+  "company": "DeltaForge",
+  "postedDate": "2026-02-17",
+  "salary": "$100,000 - $130,000"
+ },
+ {
+  "id": "50",
+  "title": "Product Designer",
+  "description": "Join Peakline Systems as a Product Designer to build impactful products with cross-functional teams.",
+  "location": "Hyderabad",
+  "jobType": "part-time",
+  "company": "Peakline Systems",
+  "postedDate": "2026-02-18",
+  "salary": "$110,000 - $145,000"
+ },
+ {
+  "id": "51",
+  "title": "Data Analyst",
+  "description": "Join NovaGrid as a Data Analyst to build impactful products with cross-functional teams.",
+  "location": "Chennai",
+  "jobType": "contract",
+  "company": "NovaGrid",
+  "postedDate": "2026-02-19",
+  "salary": "$120,000 - $160,000"
+ },
+ {
+  "id": "52",
+  "title": "Data Engineer",
+  "description": "Join Orbitlane Tech as a Data Engineer to build impactful products with cross-functional teams.",
+  "location": "Noida",
+  "jobType": "internship",
+  "company": "Orbitlane Tech",
+  "postedDate": "2026-02-20",
+  "salary": "$130,000 - $175,000"
+ },
+ {
+  "id": "53",
+  "title": "Cloud Engineer",
+  "description": "Join CrestPoint as a Cloud Engineer to build impactful products with cross-functional teams.",
+  "location": "Gurgaon",
+  "jobType": "full-time",
+  "company": "CrestPoint",
+  "postedDate": "2026-02-21",
+  "salary": "$140,000 - $190,000"
+ },
+ {
+  "id": "54",
+  "title": "Mobile App Developer",
+  "description": "Join AtlasSpring as a Mobile App Developer to build impactful products with cross-functional teams.",
+  "location": "Kolkata",
+  "jobType": "part-time",
+  "company": "AtlasSpring",
+  "postedDate": "2026-02-22",
+  "salary": "$150,000 - $210,000"
+ },
+ {
+  "id": "55",
+  "title": "SRE Engineer",
+  "description": "Join FuturaSoft as a SRE Engineer to build impactful products with cross-functional teams.",
+  "location": "Remote",
+  "jobType": "contract",
+  "company": "FuturaSoft",
+  "postedDate": "2026-02-23",
+  "salary": "$60,000 - $80,000"
+ },
+ {
+  "id": "56",
+  "title": "Technical Writer",
+  "description": "Join BoldByte as a Technical Writer to build impactful products with cross-functional teams.",
+  "location": "Banglore",
+  "jobType": "internship",
+  "company": "BoldByte",
+  "postedDate": "2026-02-24",
+  "salary": "$70,000 - $95,000"
+ },
+ {
+  "id": "57",
+  "title": "Platform Engineer",
+  "description": "Join Skyline Logic as a Platform Engineer to build impactful products with cross-functional teams.",
+  "location": "Delhi",
+  "jobType": "full-time",
+  "company": "Skyline Logic",
+  "postedDate": "2026-02-25",
+  "salary": "$80,000 - $105,000"
+ },
+ {
+  "id": "58",
+  "title": "Machine Learning Engineer",
+  "description": "Join HexaFlow as a Machine Learning Engineer to build impactful products with cross-functional teams.",
+  "location": "Mumbai",
+  "jobType": "part-time",
+  "company": "HexaFlow",
+  "postedDate": "2026-02-26",
+  "salary": "$90,000 - $120,000"
+ },
+ {
+  "id": "59",
+  "title": "Security Analyst",
+  "description": "Join PulseBridge as a Security Analyst to build impactful products with cross-functional teams.",
+  "location": "Pune",
+  "jobType": "contract",
+  "company": "PulseBridge",
+  "postedDate": "2026-02-27",
+  "salary": "$100,000 - $130,000"
+ },
+ {
+  "id": "60",
+  "title": "Business Analyst",
+  "description": "Join SonicLayer as a Business Analyst to build impactful products with cross-functional teams.",
+  "location": "Hyderabad",
+  "jobType": "internship",
+  "company": "SonicLayer",
+  "postedDate": "2026-02-28",
+  "salary": "$110,000 - $145,000"
+ },
+ {
+  "id": "61",
+  "title": "Growth Marketer",
+  "description": "Join RapidMint as a Growth Marketer to build impactful products with cross-functional teams.",
+  "location": "Chennai",
+  "jobType": "full-time",
+  "company": "RapidMint",
+  "postedDate": "2026-02-01",
+  "salary": "$120,000 - $160,000"
+ },
+ {
+  "id": "62",
+  "title": "Product Manager",
+  "description": "Join MosaicEdge as a Product Manager to build impactful products with cross-functional teams.",
+  "location": "Noida",
+  "jobType": "part-time",
+  "company": "MosaicEdge",
+  "postedDate": "2026-02-02",
+  "salary": "$130,000 - $175,000"
+ },
+ {
+  "id": "63",
+  "title": "Engineering Manager",
+  "description": "Join BrightTrail as a Engineering Manager to build impactful products with cross-functional teams.",
+  "location": "Gurgaon",
+  "jobType": "contract",
+  "company": "BrightTrail",
+  "postedDate": "2026-02-03",
+  "salary": "$140,000 - $190,000"
+ },
+ {
+  "id": "64",
+  "title": "Support Engineer",
+  "description": "Join CodeHarbor as a Support Engineer to build impactful products with cross-functional teams.",
+  "location": "Kolkata",
+  "jobType": "internship",
+  "company": "CodeHarbor",
+  "postedDate": "2026-02-04",
+  "salary": "$150,000 - $210,000"
+ },
+ {
+  "id": "65",
+  "title": "Frontend Engineer",
+  "description": "Join Northstar Digital as a Frontend Engineer to build impactful products with cross-functional teams.",
+  "location": "Remote",
+  "jobType": "full-time",
+  "company": "Northstar Digital",
+  "postedDate": "2026-02-05",
+  "salary": "$60,000 - $80,000"
+ },
+ {
+  "id": "66",
+  "title": "Backend Developer",
+  "description": "Join BlueOrbit Labs as a Backend Developer to build impactful products with cross-functional teams.",
+  "location": "Banglore",
+  "jobType": "part-time",
+  "company": "BlueOrbit Labs",
+  "postedDate": "2026-02-06",
+  "salary": "$70,000 - $95,000"
+ },
+ {
+  "id": "67",
+  "title": "Full Stack Engineer",
+  "description": "Join QuantumHive as a Full Stack Engineer to build impactful products with cross-functional teams.",
+  "location": "Delhi",
+  "jobType": "contract",
+  "company": "QuantumHive",
+  "postedDate": "2026-02-07",
+  "salary": "$80,000 - $105,000"
+ },
+ {
+  "id": "68",
+  "title": "DevOps Engineer",
+  "description": "Join NimbusWorks as a DevOps Engineer to build impactful products with cross-functional teams.",
+  "location": "Mumbai",
+  "jobType": "internship",
+  "company": "NimbusWorks",
+  "postedDate": "2026-02-08",
+  "salary": "$90,000 - $120,000"
+ },
+ {
+  "id": "69",
+  "title": "QA Automation Engineer",
+  "description": "Join DeltaForge as a QA Automation Engineer to build impactful products with cross-functional teams.",
+  "location": "Pune",
+  "jobType": "full-time",
+  "company": "DeltaForge",
+  "postedDate": "2026-02-09",
+  "salary": "$100,000 - $130,000"
+ },
+ {
+  "id": "70",
+  "title": "Product Designer",
+  "description": "Join Peakline Systems as a Product Designer to build impactful products with cross-functional teams.",
+  "location": "Hyderabad",
+  "jobType": "part-time",
+  "company": "Peakline Systems",
+  "postedDate": "2026-02-10",
+  "salary": "$110,000 - $145,000"
+ },
+ {
+  "id": "71",
+  "title": "Data Analyst",
+  "description": "Join NovaGrid as a Data Analyst to build impactful products with cross-functional teams.",
+  "location": "Chennai",
+  "jobType": "contract",
+  "company": "NovaGrid",
+  "postedDate": "2026-02-11",
+  "salary": "$120,000 - $160,000"
+ },
+ {
+  "id": "72",
+  "title": "Data Engineer",
+  "description": "Join Orbitlane Tech as a Data Engineer to build impactful products with cross-functional teams.",
+  "location": "Noida",
+  "jobType": "internship",
+  "company": "Orbitlane Tech",
+  "postedDate": "2026-02-12",
+  "salary": "$130,000 - $175,000"
+ },
+ {
+  "id": "73",
+  "title": "Cloud Engineer",
+  "description": "Join CrestPoint as a Cloud Engineer to build impactful products with cross-functional teams.",
+  "location": "Gurgaon",
+  "jobType": "full-time",
+  "company": "CrestPoint",
+  "postedDate": "2026-02-13",
+  "salary": "$140,000 - $190,000"
+ },
+ {
+  "id": "74",
+  "title": "Mobile App Developer",
+  "description": "Join AtlasSpring as a Mobile App Developer to build impactful products with cross-functional teams.",
+  "location": "Kolkata",
+  "jobType": "part-time",
+  "company": "AtlasSpring",
+  "postedDate": "2026-02-14",
+  "salary": "$150,000 - $210,000"
+ },
+ {
+  "id": "75",
+  "title": "SRE Engineer",
+  "description": "Join FuturaSoft as a SRE Engineer to build impactful products with cross-functional teams.",
+  "location": "Remote",
+  "jobType": "contract",
+  "company": "FuturaSoft",
+  "postedDate": "2026-02-15",
+  "salary": "$60,000 - $80,000"
+ },
+ {
+  "id": "76",
+  "title": "Technical Writer",
+  "description": "Join BoldByte as a Technical Writer to build impactful products with cross-functional teams.",
+  "location": "Banglore",
+  "jobType": "internship",
+  "company": "BoldByte",
+  "postedDate": "2026-02-16",
+  "salary": "$70,000 - $95,000"
+ },
+ {
+  "id": "77",
+  "title": "Platform Engineer",
+  "description": "Join Skyline Logic as a Platform Engineer to build impactful products with cross-functional teams.",
+  "location": "Delhi",
+  "jobType": "full-time",
+  "company": "Skyline Logic",
+  "postedDate": "2026-02-17",
+  "salary": "$80,000 - $105,000"
+ },
+ {
+  "id": "78",
+  "title": "Machine Learning Engineer",
+  "description": "Join HexaFlow as a Machine Learning Engineer to build impactful products with cross-functional teams.",
+  "location": "Mumbai",
+  "jobType": "part-time",
+  "company": "HexaFlow",
+  "postedDate": "2026-02-18",
+  "salary": "$90,000 - $120,000"
+ },
+ {
+  "id": "79",
+  "title": "Security Analyst",
+  "description": "Join PulseBridge as a Security Analyst to build impactful products with cross-functional teams.",
+  "location": "Pune",
+  "jobType": "contract",
+  "company": "PulseBridge",
+  "postedDate": "2026-02-19",
+  "salary": "$100,000 - $130,000"
+ },
+ {
+  "id": "80",
+  "title": "Business Analyst",
+  "description": "Join SonicLayer as a Business Analyst to build impactful products with cross-functional teams.",
+  "location": "Hyderabad",
+  "jobType": "internship",
+  "company": "SonicLayer",
+  "postedDate": "2026-02-20",
+  "salary": "$110,000 - $145,000"
+ },
+ {
+  "id": "81",
+  "title": "Growth Marketer",
+  "description": "Join RapidMint as a Growth Marketer to build impactful products with cross-functional teams.",
+  "location": "Chennai",
+  "jobType": "full-time",
+  "company": "RapidMint",
+  "postedDate": "2026-02-21",
+  "salary": "$120,000 - $160,000"
+ },
+ {
+  "id": "82",
+  "title": "Product Manager",
+  "description": "Join MosaicEdge as a Product Manager to build impactful products with cross-functional teams.",
+  "location": "Noida",
+  "jobType": "part-time",
+  "company": "MosaicEdge",
+  "postedDate": "2026-02-22",
+  "salary": "$130,000 - $175,000"
+ },
+ {
+  "id": "83",
+  "title": "Engineering Manager",
+  "description": "Join BrightTrail as a Engineering Manager to build impactful products with cross-functional teams.",
+  "location": "Gurgaon",
+  "jobType": "contract",
+  "company": "BrightTrail",
+  "postedDate": "2026-02-23",
+  "salary": "$140,000 - $190,000"
+ },
+ {
+  "id": "84",
+  "title": "Support Engineer",
+  "description": "Join CodeHarbor as a Support Engineer to build impactful products with cross-functional teams.",
+  "location": "Kolkata",
+  "jobType": "internship",
+  "company": "CodeHarbor",
+  "postedDate": "2026-02-24",
+  "salary": "$150,000 - $210,000"
+ },
+ {
+  "id": "85",
+  "title": "Frontend Engineer",
+  "description": "Join Northstar Digital as a Frontend Engineer to build impactful products with cross-functional teams.",
+  "location": "Remote",
+  "jobType": "full-time",
+  "company": "Northstar Digital",
+  "postedDate": "2026-02-25",
+  "salary": "$60,000 - $80,000"
+ },
+ {
+  "id": "86",
+  "title": "Backend Developer",
+  "description": "Join BlueOrbit Labs as a Backend Developer to build impactful products with cross-functional teams.",
+  "location": "Banglore",
+  "jobType": "part-time",
+  "company": "BlueOrbit Labs",
+  "postedDate": "2026-02-26",
+  "salary": "$70,000 - $95,000"
+ },
+ {
+  "id": "87",
+  "title": "Full Stack Engineer",
+  "description": "Join QuantumHive as a Full Stack Engineer to build impactful products with cross-functional teams.",
+  "location": "Delhi",
+  "jobType": "contract",
+  "company": "QuantumHive",
+  "postedDate": "2026-02-27",
+  "salary": "$80,000 - $105,000"
+ },
+ {
+  "id": "88",
+  "title": "DevOps Engineer",
+  "description": "Join NimbusWorks as a DevOps Engineer to build impactful products with cross-functional teams.",
+  "location": "Mumbai",
+  "jobType": "internship",
+  "company": "NimbusWorks",
+  "postedDate": "2026-02-28",
+  "salary": "$90,000 - $120,000"
+ },
+ {
+  "id": "89",
+  "title": "QA Automation Engineer",
+  "description": "Join DeltaForge as a QA Automation Engineer to build impactful products with cross-functional teams.",
+  "location": "Pune",
+  "jobType": "full-time",
+  "company": "DeltaForge",
+  "postedDate": "2026-02-01",
+  "salary": "$100,000 - $130,000"
+ },
+ {
+  "id": "90",
+  "title": "Product Designer",
+  "description": "Join Peakline Systems as a Product Designer to build impactful products with cross-functional teams.",
+  "location": "Hyderabad",
+  "jobType": "part-time",
+  "company": "Peakline Systems",
+  "postedDate": "2026-02-02",
+  "salary": "$110,000 - $145,000"
+ },
+ {
+  "id": "91",
+  "title": "Data Analyst",
+  "description": "Join NovaGrid as a Data Analyst to build impactful products with cross-functional teams.",
+  "location": "Chennai",
+  "jobType": "contract",
+  "company": "NovaGrid",
+  "postedDate": "2026-02-03",
+  "salary": "$120,000 - $160,000"
+ },
+ {
+  "id": "92",
+  "title": "Data Engineer",
+  "description": "Join Orbitlane Tech as a Data Engineer to build impactful products with cross-functional teams.",
+  "location": "Noida",
+  "jobType": "internship",
+  "company": "Orbitlane Tech",
+  "postedDate": "2026-02-04",
+  "salary": "$130,000 - $175,000"
+ },
+ {
+  "id": "93",
+  "title": "Cloud Engineer",
+  "description": "Join CrestPoint as a Cloud Engineer to build impactful products with cross-functional teams.",
+  "location": "Gurgaon",
+  "jobType": "full-time",
+  "company": "CrestPoint",
+  "postedDate": "2026-02-05",
+  "salary": "$140,000 - $190,000"
+ },
+ {
+  "id": "94",
+  "title": "Mobile App Developer",
+  "description": "Join AtlasSpring as a Mobile App Developer to build impactful products with cross-functional teams.",
+  "location": "Kolkata",
+  "jobType": "part-time",
+  "company": "AtlasSpring",
+  "postedDate": "2026-02-06",
+  "salary": "$150,000 - $210,000"
+ },
+ {
+  "id": "95",
+  "title": "SRE Engineer",
+  "description": "Join FuturaSoft as a SRE Engineer to build impactful products with cross-functional teams.",
+  "location": "Remote",
+  "jobType": "contract",
+  "company": "FuturaSoft",
+  "postedDate": "2026-02-07",
+  "salary": "$60,000 - $80,000"
+ },
+ {
+  "id": "96",
+  "title": "Technical Writer",
+  "description": "Join BoldByte as a Technical Writer to build impactful products with cross-functional teams.",
+  "location": "Banglore",
+  "jobType": "internship",
+  "company": "BoldByte",
+  "postedDate": "2026-02-08",
+  "salary": "$70,000 - $95,000"
+ },
+ {
+  "id": "97",
+  "title": "Platform Engineer",
+  "description": "Join Skyline Logic as a Platform Engineer to build impactful products with cross-functional teams.",
+  "location": "Delhi",
+  "jobType": "full-time",
+  "company": "Skyline Logic",
+  "postedDate": "2026-02-09",
+  "salary": "$80,000 - $105,000"
+ },
+ {
+  "id": "98",
+  "title": "Machine Learning Engineer",
+  "description": "Join HexaFlow as a Machine Learning Engineer to build impactful products with cross-functional teams.",
+  "location": "Mumbai",
+  "jobType": "part-time",
+  "company": "HexaFlow",
+  "postedDate": "2026-02-10",
+  "salary": "$90,000 - $120,000"
+ },
+ {
+  "id": "99",
+  "title": "Security Analyst",
+  "description": "Join PulseBridge as a Security Analyst to build impactful products with cross-functional teams.",
+  "location": "Pune",
+  "jobType": "contract",
+  "company": "PulseBridge",
+  "postedDate": "2026-02-11",
+  "salary": "$100,000 - $130,000"
+ },
+ {
+  "id": "100",
+  "title": "Business Analyst",
+  "description": "Join SonicLayer as a Business Analyst to build impactful products with cross-functional teams.",
+  "location": "Hyderabad",
+  "jobType": "internship",
+  "company": "SonicLayer",
+  "postedDate": "2026-02-12",
+  "salary": "$110,000 - $145,000"
+ },
+ {
+  "id": "101",
+  "title": "Growth Marketer",
+  "description": "Join RapidMint as a Growth Marketer to build impactful products with cross-functional teams.",
+  "location": "Chennai",
+  "jobType": "full-time",
+  "company": "RapidMint",
+  "postedDate": "2026-02-13",
+  "salary": "$120,000 - $160,000"
+ },
+ {
+  "id": "102",
+  "title": "Product Manager",
+  "description": "Join MosaicEdge as a Product Manager to build impactful products with cross-functional teams.",
+  "location": "Noida",
+  "jobType": "part-time",
+  "company": "MosaicEdge",
+  "postedDate": "2026-02-14",
+  "salary": "$130,000 - $175,000"
+ },
+ {
+  "id": "103",
+  "title": "Engineering Manager",
+  "description": "Join BrightTrail as a Engineering Manager to build impactful products with cross-functional teams.",
+  "location": "Gurgaon",
+  "jobType": "contract",
+  "company": "BrightTrail",
+  "postedDate": "2026-02-15",
+  "salary": "$140,000 - $190,000"
+ },
+ {
+  "id": "104",
+  "title": "Support Engineer",
+  "description": "Join CodeHarbor as a Support Engineer to build impactful products with cross-functional teams.",
+  "location": "Kolkata",
+  "jobType": "internship",
+  "company": "CodeHarbor",
+  "postedDate": "2026-02-16",
+  "salary": "$150,000 - $210,000"
+ },
+ {
+  "id": "105",
+  "title": "Frontend Engineer",
+  "description": "Join Northstar Digital as a Frontend Engineer to build impactful products with cross-functional teams.",
+  "location": "Remote",
+  "jobType": "full-time",
+  "company": "Northstar Digital",
+  "postedDate": "2026-02-17",
+  "salary": "$60,000 - $80,000"
+ },
+ {
+  "id": "106",
+  "title": "Backend Developer",
+  "description": "Join BlueOrbit Labs as a Backend Developer to build impactful products with cross-functional teams.",
+  "location": "Banglore",
+  "jobType": "part-time",
+  "company": "BlueOrbit Labs",
+  "postedDate": "2026-02-18",
+  "salary": "$70,000 - $95,000"
+ },
+ {
+  "id": "107",
+  "title": "Full Stack Engineer",
+  "description": "Join QuantumHive as a Full Stack Engineer to build impactful products with cross-functional teams.",
+  "location": "Delhi",
+  "jobType": "contract",
+  "company": "QuantumHive",
+  "postedDate": "2026-02-19",
+  "salary": "$80,000 - $105,000"
+ },
+ {
+  "id": "108",
+  "title": "DevOps Engineer",
+  "description": "Join NimbusWorks as a DevOps Engineer to build impactful products with cross-functional teams.",
+  "location": "Mumbai",
+  "jobType": "internship",
+  "company": "NimbusWorks",
+  "postedDate": "2026-02-20",
+  "salary": "$90,000 - $120,000"
+ },
+ {
+  "id": "109",
+  "title": "QA Automation Engineer",
+  "description": "Join DeltaForge as a QA Automation Engineer to build impactful products with cross-functional teams.",
+  "location": "Pune",
+  "jobType": "full-time",
+  "company": "DeltaForge",
+  "postedDate": "2026-02-21",
+  "salary": "$100,000 - $130,000"
+ },
+ {
+  "id": "110",
+  "title": "Product Designer",
+  "description": "Join Peakline Systems as a Product Designer to build impactful products with cross-functional teams.",
+  "location": "Hyderabad",
+  "jobType": "part-time",
+  "company": "Peakline Systems",
+  "postedDate": "2026-02-22",
+  "salary": "$110,000 - $145,000"
+ },
+ {
+  "id": "111",
+  "title": "Data Analyst",
+  "description": "Join NovaGrid as a Data Analyst to build impactful products with cross-functional teams.",
+  "location": "Chennai",
+  "jobType": "contract",
+  "company": "NovaGrid",
+  "postedDate": "2026-02-23",
+  "salary": "$120,000 - $160,000"
+ },
+ {
+  "id": "112",
+  "title": "Data Engineer",
+  "description": "Join Orbitlane Tech as a Data Engineer to build impactful products with cross-functional teams.",
+  "location": "Noida",
+  "jobType": "internship",
+  "company": "Orbitlane Tech",
+  "postedDate": "2026-02-24",
+  "salary": "$130,000 - $175,000"
+ },
+ {
+  "id": "113",
+  "title": "Cloud Engineer",
+  "description": "Join CrestPoint as a Cloud Engineer to build impactful products with cross-functional teams.",
+  "location": "Gurgaon",
+  "jobType": "full-time",
+  "company": "CrestPoint",
+  "postedDate": "2026-02-25",
+  "salary": "$140,000 - $190,000"
+ },
+ {
+  "id": "114",
+  "title": "Mobile App Developer",
+  "description": "Join AtlasSpring as a Mobile App Developer to build impactful products with cross-functional teams.",
+  "location": "Kolkata",
+  "jobType": "part-time",
+  "company": "AtlasSpring",
+  "postedDate": "2026-02-26",
+  "salary": "$150,000 - $210,000"
+ },
+ {
+  "id": "115",
+  "title": "SRE Engineer",
+  "description": "Join FuturaSoft as a SRE Engineer to build impactful products with cross-functional teams.",
+  "location": "Remote",
+  "jobType": "contract",
+  "company": "FuturaSoft",
+  "postedDate": "2026-02-27",
+  "salary": "$60,000 - $80,000"
+ },
+ {
+  "id": "116",
+  "title": "Technical Writer",
+  "description": "Join BoldByte as a Technical Writer to build impactful products with cross-functional teams.",
+  "location": "Banglore",
+  "jobType": "internship",
+  "company": "BoldByte",
+  "postedDate": "2026-02-28",
+  "salary": "$70,000 - $95,000"
+ },
+ {
+  "id": "117",
+  "title": "Platform Engineer",
+  "description": "Join Skyline Logic as a Platform Engineer to build impactful products with cross-functional teams.",
+  "location": "Delhi",
+  "jobType": "full-time",
+  "company": "Skyline Logic",
+  "postedDate": "2026-02-01",
+  "salary": "$80,000 - $105,000"
+ },
+ {
+  "id": "118",
+  "title": "Machine Learning Engineer",
+  "description": "Join HexaFlow as a Machine Learning Engineer to build impactful products with cross-functional teams.",
+  "location": "Mumbai",
+  "jobType": "part-time",
+  "company": "HexaFlow",
+  "postedDate": "2026-02-02",
+  "salary": "$90,000 - $120,000"
+ },
+ {
+  "id": "119",
+  "title": "Security Analyst",
+  "description": "Join PulseBridge as a Security Analyst to build impactful products with cross-functional teams.",
+  "location": "Pune",
+  "jobType": "contract",
+  "company": "PulseBridge",
+  "postedDate": "2026-02-03",
+  "salary": "$100,000 - $130,000"
+ },
+ {
+  "id": "120",
+  "title": "Business Analyst",
+  "description": "Join SonicLayer as a Business Analyst to build impactful products with cross-functional teams.",
+  "location": "Hyderabad",
+  "jobType": "internship",
+  "company": "SonicLayer",
+  "postedDate": "2026-02-04",
+  "salary": "$110,000 - $145,000"
+ },
+ {
+  "id": "121",
+  "title": "Growth Marketer",
+  "description": "Join RapidMint as a Growth Marketer to build impactful products with cross-functional teams.",
+  "location": "Chennai",
+  "jobType": "full-time",
+  "company": "RapidMint",
+  "postedDate": "2026-02-05",
+  "salary": "$120,000 - $160,000"
+ },
+ {
+  "id": "122",
+  "title": "Product Manager",
+  "description": "Join MosaicEdge as a Product Manager to build impactful products with cross-functional teams.",
+  "location": "Noida",
+  "jobType": "part-time",
+  "company": "MosaicEdge",
+  "postedDate": "2026-02-06",
+  "salary": "$130,000 - $175,000"
+ },
+ {
+  "id": "123",
+  "title": "Engineering Manager",
+  "description": "Join BrightTrail as a Engineering Manager to build impactful products with cross-functional teams.",
+  "location": "Gurgaon",
+  "jobType": "contract",
+  "company": "BrightTrail",
+  "postedDate": "2026-02-07",
+  "salary": "$140,000 - $190,000"
+ },
+ {
+  "id": "124",
+  "title": "Support Engineer",
+  "description": "Join CodeHarbor as a Support Engineer to build impactful products with cross-functional teams.",
+  "location": "Kolkata",
+  "jobType": "internship",
+  "company": "CodeHarbor",
+  "postedDate": "2026-02-08",
+  "salary": "$150,000 - $210,000"
+ },
+ {
+  "id": "125",
+  "title": "Frontend Engineer",
+  "description": "Join Northstar Digital as a Frontend Engineer to build impactful products with cross-functional teams.",
+  "location": "Remote",
+  "jobType": "full-time",
+  "company": "Northstar Digital",
+  "postedDate": "2026-02-09",
+  "salary": "$60,000 - $80,000"
+ },
+ {
+  "id": "126",
+  "title": "Backend Developer",
+  "description": "Join BlueOrbit Labs as a Backend Developer to build impactful products with cross-functional teams.",
+  "location": "Banglore",
+  "jobType": "part-time",
+  "company": "BlueOrbit Labs",
+  "postedDate": "2026-02-10",
+  "salary": "$70,000 - $95,000"
+ },
+ {
+  "id": "127",
+  "title": "Full Stack Engineer",
+  "description": "Join QuantumHive as a Full Stack Engineer to build impactful products with cross-functional teams.",
+  "location": "Delhi",
+  "jobType": "contract",
+  "company": "QuantumHive",
+  "postedDate": "2026-02-11",
+  "salary": "$80,000 - $105,000"
+ },
+ {
+  "id": "128",
+  "title": "DevOps Engineer",
+  "description": "Join NimbusWorks as a DevOps Engineer to build impactful products with cross-functional teams.",
+  "location": "Mumbai",
+  "jobType": "internship",
+  "company": "NimbusWorks",
+  "postedDate": "2026-02-12",
+  "salary": "$90,000 - $120,000"
+ },
+ {
+  "id": "129",
+  "title": "QA Automation Engineer",
+  "description": "Join DeltaForge as a QA Automation Engineer to build impactful products with cross-functional teams.",
+  "location": "Pune",
+  "jobType": "full-time",
+  "company": "DeltaForge",
+  "postedDate": "2026-02-13",
+  "salary": "$100,000 - $130,000"
+ },
+ {
+  "id": "130",
+  "title": "Product Designer",
+  "description": "Join Peakline Systems as a Product Designer to build impactful products with cross-functional teams.",
+  "location": "Hyderabad",
+  "jobType": "part-time",
+  "company": "Peakline Systems",
+  "postedDate": "2026-02-14",
+  "salary": "$110,000 - $145,000"
+ },
+ {
+  "id": "131",
+  "title": "Data Analyst",
+  "description": "Join NovaGrid as a Data Analyst to build impactful products with cross-functional teams.",
+  "location": "Chennai",
+  "jobType": "contract",
+  "company": "NovaGrid",
+  "postedDate": "2026-02-15",
+  "salary": "$120,000 - $160,000"
+ },
+ {
+  "id": "132",
+  "title": "Data Engineer",
+  "description": "Join Orbitlane Tech as a Data Engineer to build impactful products with cross-functional teams.",
+  "location": "Noida",
+  "jobType": "internship",
+  "company": "Orbitlane Tech",
+  "postedDate": "2026-02-16",
+  "salary": "$130,000 - $175,000"
+ },
+ {
+  "id": "133",
+  "title": "Cloud Engineer",
+  "description": "Join CrestPoint as a Cloud Engineer to build impactful products with cross-functional teams.",
+  "location": "Gurgaon",
+  "jobType": "full-time",
+  "company": "CrestPoint",
+  "postedDate": "2026-02-17",
+  "salary": "$140,000 - $190,000"
+ },
+ {
+  "id": "134",
+  "title": "Mobile App Developer",
+  "description": "Join AtlasSpring as a Mobile App Developer to build impactful products with cross-functional teams.",
+  "location": "Kolkata",
+  "jobType": "part-time",
+  "company": "AtlasSpring",
+  "postedDate": "2026-02-18",
+  "salary": "$150,000 - $210,000"
+ },
+ {
+  "id": "135",
+  "title": "SRE Engineer",
+  "description": "Join FuturaSoft as a SRE Engineer to build impactful products with cross-functional teams.",
+  "location": "Remote",
+  "jobType": "contract",
+  "company": "FuturaSoft",
+  "postedDate": "2026-02-19",
+  "salary": "$60,000 - $80,000"
+ },
+ {
+  "id": "136",
+  "title": "Technical Writer",
+  "description": "Join BoldByte as a Technical Writer to build impactful products with cross-functional teams.",
+  "location": "Banglore",
+  "jobType": "internship",
+  "company": "BoldByte",
+  "postedDate": "2026-02-20",
+  "salary": "$70,000 - $95,000"
+ },
+ {
+  "id": "137",
+  "title": "Platform Engineer",
+  "description": "Join Skyline Logic as a Platform Engineer to build impactful products with cross-functional teams.",
+  "location": "Delhi",
+  "jobType": "full-time",
+  "company": "Skyline Logic",
+  "postedDate": "2026-02-21",
+  "salary": "$80,000 - $105,000"
+ },
+ {
+  "id": "138",
+  "title": "Machine Learning Engineer",
+  "description": "Join HexaFlow as a Machine Learning Engineer to build impactful products with cross-functional teams.",
+  "location": "Mumbai",
+  "jobType": "part-time",
+  "company": "HexaFlow",
+  "postedDate": "2026-02-22",
+  "salary": "$90,000 - $120,000"
+ },
+ {
+  "id": "139",
+  "title": "Security Analyst",
+  "description": "Join PulseBridge as a Security Analyst to build impactful products with cross-functional teams.",
+  "location": "Pune",
+  "jobType": "contract",
+  "company": "PulseBridge",
+  "postedDate": "2026-02-23",
+  "salary": "$100,000 - $130,000"
+ },
+ {
+  "id": "140",
+  "title": "Business Analyst",
+  "description": "Join SonicLayer as a Business Analyst to build impactful products with cross-functional teams.",
+  "location": "Hyderabad",
+  "jobType": "internship",
+  "company": "SonicLayer",
+  "postedDate": "2026-02-24",
+  "salary": "$110,000 - $145,000"
+ },
+ {
+  "id": "141",
+  "title": "Growth Marketer",
+  "description": "Join RapidMint as a Growth Marketer to build impactful products with cross-functional teams.",
+  "location": "Chennai",
+  "jobType": "full-time",
+  "company": "RapidMint",
+  "postedDate": "2026-02-25",
+  "salary": "$120,000 - $160,000"
+ },
+ {
+  "id": "142",
+  "title": "Product Manager",
+  "description": "Join MosaicEdge as a Product Manager to build impactful products with cross-functional teams.",
+  "location": "Noida",
+  "jobType": "part-time",
+  "company": "MosaicEdge",
+  "postedDate": "2026-02-26",
+  "salary": "$130,000 - $175,000"
+ },
+ {
+  "id": "143",
+  "title": "Engineering Manager",
+  "description": "Join BrightTrail as a Engineering Manager to build impactful products with cross-functional teams.",
+  "location": "Gurgaon",
+  "jobType": "contract",
+  "company": "BrightTrail",
+  "postedDate": "2026-02-27",
+  "salary": "$140,000 - $190,000"
+ },
+ {
+  "id": "144",
+  "title": "Support Engineer",
+  "description": "Join CodeHarbor as a Support Engineer to build impactful products with cross-functional teams.",
+  "location": "Kolkata",
+  "jobType": "internship",
+  "company": "CodeHarbor",
+  "postedDate": "2026-02-28",
+  "salary": "$150,000 - $210,000"
+ },
+ {
+  "id": "145",
+  "title": "Frontend Engineer",
+  "description": "Join Northstar Digital as a Frontend Engineer to build impactful products with cross-functional teams.",
+  "location": "Remote",
+  "jobType": "full-time",
+  "company": "Northstar Digital",
+  "postedDate": "2026-02-01",
+  "salary": "$60,000 - $80,000"
+ },
+ {
+  "id": "146",
+  "title": "Backend Developer",
+  "description": "Join BlueOrbit Labs as a Backend Developer to build impactful products with cross-functional teams.",
+  "location": "Banglore",
+  "jobType": "part-time",
+  "company": "BlueOrbit Labs",
+  "postedDate": "2026-02-02",
+  "salary": "$70,000 - $95,000"
+ },
+ {
+  "id": "147",
+  "title": "Full Stack Engineer",
+  "description": "Join QuantumHive as a Full Stack Engineer to build impactful products with cross-functional teams.",
+  "location": "Delhi",
+  "jobType": "contract",
+  "company": "QuantumHive",
+  "postedDate": "2026-02-03",
+  "salary": "$80,000 - $105,000"
+ },
+ {
+  "id": "148",
+  "title": "DevOps Engineer",
+  "description": "Join NimbusWorks as a DevOps Engineer to build impactful products with cross-functional teams.",
+  "location": "Mumbai",
+  "jobType": "internship",
+  "company": "NimbusWorks",
+  "postedDate": "2026-02-04",
+  "salary": "$90,000 - $120,000"
+ },
+ {
+  "id": "149",
+  "title": "QA Automation Engineer",
+  "description": "Join DeltaForge as a QA Automation Engineer to build impactful products with cross-functional teams.",
+  "location": "Pune",
+  "jobType": "full-time",
+  "company": "DeltaForge",
+  "postedDate": "2026-02-05",
+  "salary": "$100,000 - $130,000"
+ },
+ {
+  "id": "150",
+  "title": "Product Designer",
+  "description": "Join Peakline Systems as a Product Designer to build impactful products with cross-functional teams.",
+  "location": "Hyderabad",
+  "jobType": "part-time",
+  "company": "Peakline Systems",
+  "postedDate": "2026-02-06",
+  "salary": "$110,000 - $145,000"
+ },
+ {
+  "id": "151",
+  "title": "Data Analyst",
+  "description": "Join NovaGrid as a Data Analyst to build impactful products with cross-functional teams.",
+  "location": "Chennai",
+  "jobType": "contract",
+  "company": "NovaGrid",
+  "postedDate": "2026-02-07",
+  "salary": "$120,000 - $160,000"
+ },
+ {
+  "id": "152",
+  "title": "Data Engineer",
+  "description": "Join Orbitlane Tech as a Data Engineer to build impactful products with cross-functional teams.",
+  "location": "Noida",
+  "jobType": "internship",
+  "company": "Orbitlane Tech",
+  "postedDate": "2026-02-08",
+  "salary": "$130,000 - $175,000"
+ },
+ {
+  "id": "153",
+  "title": "Cloud Engineer",
+  "description": "Join CrestPoint as a Cloud Engineer to build impactful products with cross-functional teams.",
+  "location": "Gurgaon",
+  "jobType": "full-time",
+  "company": "CrestPoint",
+  "postedDate": "2026-02-09",
+  "salary": "$140,000 - $190,000"
+ },
+ {
+  "id": "154",
+  "title": "Mobile App Developer",
+  "description": "Join AtlasSpring as a Mobile App Developer to build impactful products with cross-functional teams.",
+  "location": "Kolkata",
+  "jobType": "part-time",
+  "company": "AtlasSpring",
+  "postedDate": "2026-02-10",
+  "salary": "$150,000 - $210,000"
+ },
+ {
+  "id": "155",
+  "title": "SRE Engineer",
+  "description": "Join FuturaSoft as a SRE Engineer to build impactful products with cross-functional teams.",
+  "location": "Remote",
+  "jobType": "contract",
+  "company": "FuturaSoft",
+  "postedDate": "2026-02-11",
+  "salary": "$60,000 - $80,000"
+ },
+ {
+  "id": "156",
+  "title": "Technical Writer",
+  "description": "Join BoldByte as a Technical Writer to build impactful products with cross-functional teams.",
+  "location": "Banglore",
+  "jobType": "internship",
+  "company": "BoldByte",
+  "postedDate": "2026-02-12",
+  "salary": "$70,000 - $95,000"
+ },
+ {
+  "id": "157",
+  "title": "Platform Engineer",
+  "description": "Join Skyline Logic as a Platform Engineer to build impactful products with cross-functional teams.",
+  "location": "Delhi",
+  "jobType": "full-time",
+  "company": "Skyline Logic",
+  "postedDate": "2026-02-13",
+  "salary": "$80,000 - $105,000"
+ },
+ {
+  "id": "158",
+  "title": "Machine Learning Engineer",
+  "description": "Join HexaFlow as a Machine Learning Engineer to build impactful products with cross-functional teams.",
+  "location": "Mumbai",
+  "jobType": "part-time",
+  "company": "HexaFlow",
+  "postedDate": "2026-02-14",
+  "salary": "$90,000 - $120,000"
+ },
+ {
+  "id": "159",
+  "title": "Security Analyst",
+  "description": "Join PulseBridge as a Security Analyst to build impactful products with cross-functional teams.",
+  "location": "Pune",
+  "jobType": "contract",
+  "company": "PulseBridge",
+  "postedDate": "2026-02-15",
+  "salary": "$100,000 - $130,000"
+ },
+ {
+  "id": "160",
+  "title": "Business Analyst",
+  "description": "Join SonicLayer as a Business Analyst to build impactful products with cross-functional teams.",
+  "location": "Hyderabad",
+  "jobType": "internship",
+  "company": "SonicLayer",
+  "postedDate": "2026-02-16",
+  "salary": "$110,000 - $145,000"
+ },
+ {
+  "id": "161",
+  "title": "Growth Marketer",
+  "description": "Join RapidMint as a Growth Marketer to build impactful products with cross-functional teams.",
+  "location": "Chennai",
+  "jobType": "full-time",
+  "company": "RapidMint",
+  "postedDate": "2026-02-17",
+  "salary": "$120,000 - $160,000"
+ },
+ {
+  "id": "162",
+  "title": "Product Manager",
+  "description": "Join MosaicEdge as a Product Manager to build impactful products with cross-functional teams.",
+  "location": "Noida",
+  "jobType": "part-time",
+  "company": "MosaicEdge",
+  "postedDate": "2026-02-18",
+  "salary": "$130,000 - $175,000"
+ },
+ {
+  "id": "163",
+  "title": "Engineering Manager",
+  "description": "Join BrightTrail as a Engineering Manager to build impactful products with cross-functional teams.",
+  "location": "Gurgaon",
+  "jobType": "contract",
+  "company": "BrightTrail",
+  "postedDate": "2026-02-19",
+  "salary": "$140,000 - $190,000"
+ },
+ {
+  "id": "164",
+  "title": "Support Engineer",
+  "description": "Join CodeHarbor as a Support Engineer to build impactful products with cross-functional teams.",
+  "location": "Kolkata",
+  "jobType": "internship",
+  "company": "CodeHarbor",
+  "postedDate": "2026-02-20",
+  "salary": "$150,000 - $210,000"
+ },
+ {
+  "id": "165",
+  "title": "Frontend Engineer",
+  "description": "Join Northstar Digital as a Frontend Engineer to build impactful products with cross-functional teams.",
+  "location": "Remote",
+  "jobType": "full-time",
+  "company": "Northstar Digital",
+  "postedDate": "2026-02-21",
+  "salary": "$60,000 - $80,000"
+ },
+ {
+  "id": "166",
+  "title": "Backend Developer",
+  "description": "Join BlueOrbit Labs as a Backend Developer to build impactful products with cross-functional teams.",
+  "location": "Banglore",
+  "jobType": "part-time",
+  "company": "BlueOrbit Labs",
+  "postedDate": "2026-02-22",
+  "salary": "$70,000 - $95,000"
+ },
+ {
+  "id": "167",
+  "title": "Full Stack Engineer",
+  "description": "Join QuantumHive as a Full Stack Engineer to build impactful products with cross-functional teams.",
+  "location": "Delhi",
+  "jobType": "contract",
+  "company": "QuantumHive",
+  "postedDate": "2026-02-23",
+  "salary": "$80,000 - $105,000"
+ },
+ {
+  "id": "168",
+  "title": "DevOps Engineer",
+  "description": "Join NimbusWorks as a DevOps Engineer to build impactful products with cross-functional teams.",
+  "location": "Mumbai",
+  "jobType": "internship",
+  "company": "NimbusWorks",
+  "postedDate": "2026-02-24",
+  "salary": "$90,000 - $120,000"
+ },
+ {
+  "id": "169",
+  "title": "QA Automation Engineer",
+  "description": "Join DeltaForge as a QA Automation Engineer to build impactful products with cross-functional teams.",
+  "location": "Pune",
+  "jobType": "full-time",
+  "company": "DeltaForge",
+  "postedDate": "2026-02-25",
+  "salary": "$100,000 - $130,000"
+ },
+ {
+  "id": "170",
+  "title": "Product Designer",
+  "description": "Join Peakline Systems as a Product Designer to build impactful products with cross-functional teams.",
+  "location": "Hyderabad",
+  "jobType": "part-time",
+  "company": "Peakline Systems",
+  "postedDate": "2026-02-26",
+  "salary": "$110,000 - $145,000"
+ },
+ {
+  "id": "171",
+  "title": "Data Analyst",
+  "description": "Join NovaGrid as a Data Analyst to build impactful products with cross-functional teams.",
+  "location": "Chennai",
+  "jobType": "contract",
+  "company": "NovaGrid",
+  "postedDate": "2026-02-27",
+  "salary": "$120,000 - $160,000"
+ },
+ {
+  "id": "172",
+  "title": "Data Engineer",
+  "description": "Join Orbitlane Tech as a Data Engineer to build impactful products with cross-functional teams.",
+  "location": "Noida",
+  "jobType": "internship",
+  "company": "Orbitlane Tech",
+  "postedDate": "2026-02-28",
+  "salary": "$130,000 - $175,000"
+ },
+ {
+  "id": "173",
+  "title": "Cloud Engineer",
+  "description": "Join CrestPoint as a Cloud Engineer to build impactful products with cross-functional teams.",
+  "location": "Gurgaon",
+  "jobType": "full-time",
+  "company": "CrestPoint",
+  "postedDate": "2026-02-01",
+  "salary": "$140,000 - $190,000"
+ },
+ {
+  "id": "174",
+  "title": "Mobile App Developer",
+  "description": "Join AtlasSpring as a Mobile App Developer to build impactful products with cross-functional teams.",
+  "location": "Kolkata",
+  "jobType": "part-time",
+  "company": "AtlasSpring",
+  "postedDate": "2026-02-02",
+  "salary": "$150,000 - $210,000"
+ },
+ {
+  "id": "175",
+  "title": "SRE Engineer",
+  "description": "Join FuturaSoft as a SRE Engineer to build impactful products with cross-functional teams.",
+  "location": "Remote",
+  "jobType": "contract",
+  "company": "FuturaSoft",
+  "postedDate": "2026-02-03",
+  "salary": "$60,000 - $80,000"
+ },
+ {
+  "id": "176",
+  "title": "Technical Writer",
+  "description": "Join BoldByte as a Technical Writer to build impactful products with cross-functional teams.",
+  "location": "Banglore",
+  "jobType": "internship",
+  "company": "BoldByte",
+  "postedDate": "2026-02-04",
+  "salary": "$70,000 - $95,000"
+ },
+ {
+  "id": "177",
+  "title": "Platform Engineer",
+  "description": "Join Skyline Logic as a Platform Engineer to build impactful products with cross-functional teams.",
+  "location": "Delhi",
+  "jobType": "full-time",
+  "company": "Skyline Logic",
+  "postedDate": "2026-02-05",
+  "salary": "$80,000 - $105,000"
+ },
+ {
+  "id": "178",
+  "title": "Machine Learning Engineer",
+  "description": "Join HexaFlow as a Machine Learning Engineer to build impactful products with cross-functional teams.",
+  "location": "Mumbai",
+  "jobType": "part-time",
+  "company": "HexaFlow",
+  "postedDate": "2026-02-06",
+  "salary": "$90,000 - $120,000"
+ },
+ {
+  "id": "179",
+  "title": "Security Analyst",
+  "description": "Join PulseBridge as a Security Analyst to build impactful products with cross-functional teams.",
+  "location": "Pune",
+  "jobType": "contract",
+  "company": "PulseBridge",
+  "postedDate": "2026-02-07",
+  "salary": "$100,000 - $130,000"
+ },
+ {
+  "id": "180",
+  "title": "Business Analyst",
+  "description": "Join SonicLayer as a Business Analyst to build impactful products with cross-functional teams.",
+  "location": "Hyderabad",
+  "jobType": "internship",
+  "company": "SonicLayer",
+  "postedDate": "2026-02-08",
+  "salary": "$110,000 - $145,000"
+ },
+ {
+  "id": "181",
+  "title": "Growth Marketer",
+  "description": "Join RapidMint as a Growth Marketer to build impactful products with cross-functional teams.",
+  "location": "Chennai",
+  "jobType": "full-time",
+  "company": "RapidMint",
+  "postedDate": "2026-02-09",
+  "salary": "$120,000 - $160,000"
+ },
+ {
+  "id": "182",
+  "title": "Product Manager",
+  "description": "Join MosaicEdge as a Product Manager to build impactful products with cross-functional teams.",
+  "location": "Noida",
+  "jobType": "part-time",
+  "company": "MosaicEdge",
+  "postedDate": "2026-02-10",
+  "salary": "$130,000 - $175,000"
+ },
+ {
+  "id": "183",
+  "title": "Engineering Manager",
+  "description": "Join BrightTrail as a Engineering Manager to build impactful products with cross-functional teams.",
+  "location": "Gurgaon",
+  "jobType": "contract",
+  "company": "BrightTrail",
+  "postedDate": "2026-02-11",
+  "salary": "$140,000 - $190,000"
+ },
+ {
+  "id": "184",
+  "title": "Support Engineer",
+  "description": "Join CodeHarbor as a Support Engineer to build impactful products with cross-functional teams.",
+  "location": "Kolkata",
+  "jobType": "internship",
+  "company": "CodeHarbor",
+  "postedDate": "2026-02-12",
+  "salary": "$150,000 - $210,000"
+ },
+ {
+  "id": "185",
+  "title": "Frontend Engineer",
+  "description": "Join Northstar Digital as a Frontend Engineer to build impactful products with cross-functional teams.",
+  "location": "Remote",
+  "jobType": "full-time",
+  "company": "Northstar Digital",
+  "postedDate": "2026-02-13",
+  "salary": "$60,000 - $80,000"
+ },
+ {
+  "id": "186",
+  "title": "Backend Developer",
+  "description": "Join BlueOrbit Labs as a Backend Developer to build impactful products with cross-functional teams.",
+  "location": "Banglore",
+  "jobType": "part-time",
+  "company": "BlueOrbit Labs",
+  "postedDate": "2026-02-14",
+  "salary": "$70,000 - $95,000"
+ },
+ {
+  "id": "187",
+  "title": "Full Stack Engineer",
+  "description": "Join QuantumHive as a Full Stack Engineer to build impactful products with cross-functional teams.",
+  "location": "Delhi",
+  "jobType": "contract",
+  "company": "QuantumHive",
+  "postedDate": "2026-02-15",
+  "salary": "$80,000 - $105,000"
+ },
+ {
+  "id": "188",
+  "title": "DevOps Engineer",
+  "description": "Join NimbusWorks as a DevOps Engineer to build impactful products with cross-functional teams.",
+  "location": "Mumbai",
+  "jobType": "internship",
+  "company": "NimbusWorks",
+  "postedDate": "2026-02-16",
+  "salary": "$90,000 - $120,000"
+ },
+ {
+  "id": "189",
+  "title": "QA Automation Engineer",
+  "description": "Join DeltaForge as a QA Automation Engineer to build impactful products with cross-functional teams.",
+  "location": "Pune",
+  "jobType": "full-time",
+  "company": "DeltaForge",
+  "postedDate": "2026-02-17",
+  "salary": "$100,000 - $130,000"
+ },
+ {
+  "id": "190",
+  "title": "Product Designer",
+  "description": "Join Peakline Systems as a Product Designer to build impactful products with cross-functional teams.",
+  "location": "Hyderabad",
+  "jobType": "part-time",
+  "company": "Peakline Systems",
+  "postedDate": "2026-02-18",
+  "salary": "$110,000 - $145,000"
+ },
+ {
+  "id": "191",
+  "title": "Data Analyst",
+  "description": "Join NovaGrid as a Data Analyst to build impactful products with cross-functional teams.",
+  "location": "Chennai",
+  "jobType": "contract",
+  "company": "NovaGrid",
+  "postedDate": "2026-02-19",
+  "salary": "$120,000 - $160,000"
+ },
+ {
+  "id": "192",
+  "title": "Data Engineer",
+  "description": "Join Orbitlane Tech as a Data Engineer to build impactful products with cross-functional teams.",
+  "location": "Noida",
+  "jobType": "internship",
+  "company": "Orbitlane Tech",
+  "postedDate": "2026-02-20",
+  "salary": "$130,000 - $175,000"
+ },
+ {
+  "id": "193",
+  "title": "Cloud Engineer",
+  "description": "Join CrestPoint as a Cloud Engineer to build impactful products with cross-functional teams.",
+  "location": "Gurgaon",
+  "jobType": "full-time",
+  "company": "CrestPoint",
+  "postedDate": "2026-02-21",
+  "salary": "$140,000 - $190,000"
+ },
+ {
+  "id": "194",
+  "title": "Mobile App Developer",
+  "description": "Join AtlasSpring as a Mobile App Developer to build impactful products with cross-functional teams.",
+  "location": "Kolkata",
+  "jobType": "part-time",
+  "company": "AtlasSpring",
+  "postedDate": "2026-02-22",
+  "salary": "$150,000 - $210,000"
+ },
+ {
+  "id": "195",
+  "title": "SRE Engineer",
+  "description": "Join FuturaSoft as a SRE Engineer to build impactful products with cross-functional teams.",
+  "location": "Remote",
+  "jobType": "contract",
+  "company": "FuturaSoft",
+  "postedDate": "2026-02-23",
+  "salary": "$60,000 - $80,000"
+ },
+ {
+  "id": "196",
+  "title": "Technical Writer",
+  "description": "Join BoldByte as a Technical Writer to build impactful products with cross-functional teams.",
+  "location": "Banglore",
+  "jobType": "internship",
+  "company": "BoldByte",
+  "postedDate": "2026-02-24",
+  "salary": "$70,000 - $95,000"
+ },
+ {
+  "id": "197",
+  "title": "Platform Engineer",
+  "description": "Join Skyline Logic as a Platform Engineer to build impactful products with cross-functional teams.",
+  "location": "Delhi",
+  "jobType": "full-time",
+  "company": "Skyline Logic",
+  "postedDate": "2026-02-25",
+  "salary": "$80,000 - $105,000"
+ },
+ {
+  "id": "198",
+  "title": "Machine Learning Engineer",
+  "description": "Join HexaFlow as a Machine Learning Engineer to build impactful products with cross-functional teams.",
+  "location": "Mumbai",
+  "jobType": "part-time",
+  "company": "HexaFlow",
+  "postedDate": "2026-02-26",
+  "salary": "$90,000 - $120,000"
+ },
+ {
+  "id": "199",
+  "title": "Security Analyst",
+  "description": "Join PulseBridge as a Security Analyst to build impactful products with cross-functional teams.",
+  "location": "Pune",
+  "jobType": "contract",
+  "company": "PulseBridge",
+  "postedDate": "2026-02-27",
+  "salary": "$100,000 - $130,000"
+ },
+ {
+  "id": "200",
+  "title": "Business Analyst",
+  "description": "Join SonicLayer as a Business Analyst to build impactful products with cross-functional teams.",
+  "location": "Hyderabad",
+  "jobType": "internship",
+  "company": "SonicLayer",
+  "postedDate": "2026-02-28",
+  "salary": "$110,000 - $145,000"
+ },
+ {
+  "id": "201",
+  "title": "Growth Marketer",
+  "description": "Join RapidMint as a Growth Marketer to build impactful products with cross-functional teams.",
+  "location": "Chennai",
+  "jobType": "full-time",
+  "company": "RapidMint",
+  "postedDate": "2026-02-01",
+  "salary": "$120,000 - $160,000"
+ },
+ {
+  "id": "202",
+  "title": "Product Manager",
+  "description": "Join MosaicEdge as a Product Manager to build impactful products with cross-functional teams.",
+  "location": "Noida",
+  "jobType": "part-time",
+  "company": "MosaicEdge",
+  "postedDate": "2026-02-02",
+  "salary": "$130,000 - $175,000"
+ },
+ {
+  "id": "203",
+  "title": "Engineering Manager",
+  "description": "Join BrightTrail as a Engineering Manager to build impactful products with cross-functional teams.",
+  "location": "Gurgaon",
+  "jobType": "contract",
+  "company": "BrightTrail",
+  "postedDate": "2026-02-03",
+  "salary": "$140,000 - $190,000"
+ },
+ {
+  "id": "204",
+  "title": "Support Engineer",
+  "description": "Join CodeHarbor as a Support Engineer to build impactful products with cross-functional teams.",
+  "location": "Kolkata",
+  "jobType": "internship",
+  "company": "CodeHarbor",
+  "postedDate": "2026-02-04",
+  "salary": "$150,000 - $210,000"
+ }
+]

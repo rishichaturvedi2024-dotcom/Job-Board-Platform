@@ -15,7 +15,7 @@ Professional job listing platform where users can browse open roles, search by k
 - Saved Jobs page and local persistence.
 - Application Tracker page with status updates (Applied, Reviewed, Shortlisted, Rejected).
 - Light/Dark mode toggle with theme persistence.
-- 100+ mock roles for realistic browsing and filtering.
+- 204 generated sample roles. They are not real vacancies.
 
 ## Project Structure
 
@@ -27,11 +27,9 @@ job-listing-web-app/
       pages/
       services/
       data/
-  server/                 # Express + TypeScript backend
+  server/                 # Express + TypeScript API, SQLite storage
     src/
-      controllers/
-      routes/
-      models/
+    test/
   index.html              # Root entry for GitHub Pages redirect
   README.md
 ```
@@ -48,15 +46,31 @@ npm start
 
 Open: http://localhost:3000
 
-### Backend
+### Backend (optional)
+
+The live site has no server: it uses generated sample jobs and keeps your data in the browser. To run with the API instead, you need Node 22.13 or later:
 
 ```bash
 cd server
 npm install
+npm test
 npm start
 ```
 
-API runs on: http://localhost:5000
+The API runs on http://localhost:5000/api and stores data in SQLite. Point the frontend at it by creating `client/.env` with this line, then restart it:
+
+```
+REACT_APP_API_BASE_URL=http://localhost:5000/api
+```
+
+| Route | Purpose |
+|---|---|
+| `GET /jobs`, `GET /jobs/:id` | List, search (`search`, `location`, `jobType`) and read jobs |
+| `GET`, `POST /applications` | List your applications, or apply |
+| `PATCH`, `DELETE /applications/:id` | Update the status, or withdraw |
+| `GET`, `POST /savedJobs`, `DELETE /savedJobs/:jobId` | Saved jobs |
+
+Applications and saved jobs are private to a visitor. There is no login: the browser creates a long random key and sends it with each request, so anyone who has the key can see that data. A real deployment needs proper accounts.
 
 ## GitHub Pages Setup (main / root)
 

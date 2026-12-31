@@ -2,8 +2,26 @@ import axios from 'axios';
 import { mockJobs } from '../data/mockJobs';
 
 const API_BASE_URL = process.env.REACT_APP_API_BASE_URL;
+const VISITOR_KEY = 'visitor-key';
 const SAVED_JOB_IDS_KEY = 'saved-job-ids';
 const APPLICATIONS_KEY = 'submitted-applications';
+
+/** A random key that stands in for a login, so the server returns only this visitor's data. */
+const getVisitorKey = () => {
+    let key = window.localStorage.getItem(VISITOR_KEY);
+    if (!key) {
+        const bytes = window.crypto.getRandomValues(new Uint8Array(24));
+        key = Array.from(bytes, (byte) => byte.toString(16).padStart(2, '0')).join('');
+        window.localStorage.setItem(VISITOR_KEY, key);
+    }
+    return key;
+};
+
+const http = axios.create({ timeout: 10000 });
+http.interceptors.request.use((config) => {
+    config.headers['X-Visitor-Key'] = getVisitorKey();
+    return config;
+});
 
 const normalizeStoredApplications = (value) => {
     if (!Array.isArray(value)) {
@@ -88,7 +106,7 @@ export const fetchJobs = async (filters) => {
     }
 
     try {
-        const response = await axios.get(`${API_BASE_URL}/jobs`, { params: filters });
+        const response = await http.get(`${API_BASE_URL}/jobs`, { params: filters });
         return response.data;
     } catch {
         return getLocalJobs(filters);
@@ -101,7 +119,7 @@ export const fetchJobDetails = async (jobId) => {
     }
 
     try {
-        const response = await axios.get(`${API_BASE_URL}/jobs/${jobId}`);
+        const response = await http.get(`${API_BASE_URL}/jobs/${jobId}`);
         return response.data;
     } catch {
         return mockJobs.find((job) => job.id === jobId) ?? null;
@@ -130,12 +148,16 @@ export const submitApplication = async (applicationData) => {
     }
 
     try {
-        const response = await axios.post(`${API_BASE_URL}/applications`, applicationData);
+        const response = await http.post(`${API_BASE_URL}/applications`, { ...input, resume: input.resume?.name });
         const parsed = getStoredApplications();
-        parsed.push(localApplication);
+        parsed.push({ ...localApplication, id: response.data.id });
         setStoredApplications(parsed);
         return response.data;
-    } catch {
+    } catch (error) {
+        // The server read the application and refused it, so do not pretend it was saved.
+        if (error.response?.status === 400 || error.response?.status === 409) {
+            throw new Error(error.response.data.message);
+        }
         const parsed = getStoredApplications();
         parsed.push(localApplication);
         setStoredApplications(parsed);
@@ -150,7 +172,7 @@ export const fetchTrackedApplications = async () => {
     }
 
     try {
-        const response = await axios.get(`${API_BASE_URL}/applications`);
+        const response = await http.get(`${API_BASE_URL}/applications`);
         const normalized = normalizeStoredApplications(response.data);
         if (normalized.length > 0) {
             setStoredApplications(normalized);
@@ -175,7 +197,7 @@ export const updateApplicationStatus = async (applicationId, status) => {
     }
 
     try {
-        await axios.patch(`${API_BASE_URL}/applications/${applicationId}`, { status });
+        await http.patch(`${API_BASE_URL}/applications/${applicationId}`, { status });
         return { message: 'Status updated successfully.' };
     } catch {
         return { message: 'Status updated locally.' };
@@ -192,7 +214,7 @@ export const removeTrackedApplication = async (applicationId) => {
     }
 
     try {
-        await axios.delete(`${API_BASE_URL}/applications/${applicationId}`);
+        await http.delete(`${API_BASE_URL}/applications/${applicationId}`);
         return { message: 'Application removed successfully.' };
     } catch {
         return { message: 'Application removed locally.' };
@@ -211,7 +233,7 @@ export const saveJob = async (jobId) => {
     }
 
     try {
-        await axios.post(`${API_BASE_URL}/savedJobs`, { jobId });
+        await http.post(`${API_BASE_URL}/savedJobs`, { jobId });
         return { message: 'Job saved successfully.' };
     } catch {
         return { message: 'Job saved locally.' };
@@ -226,7 +248,7 @@ export const fetchSavedJobs = async () => {
     }
 
     try {
-        const response = await axios.get(`${API_BASE_URL}/savedJobs`);
+        const response = await http.get(`${API_BASE_URL}/savedJobs`);
         const idsFromApi = response.data.map((item) => item.jobId);
         setSavedJobIds(idsFromApi);
 
@@ -246,7 +268,7 @@ export const clearSavedJobs = async () => {
 
     try {
         await Promise.all(
-            savedIds.map((id) => axios.delete(`${API_BASE_URL}/savedJobs/${id}`))
+            savedIds.map((id) => http.delete(`${API_BASE_URL}/savedJobs/${id}`))
         );
         return { message: 'Saved jobs cleared successfully.' };
     } catch {
