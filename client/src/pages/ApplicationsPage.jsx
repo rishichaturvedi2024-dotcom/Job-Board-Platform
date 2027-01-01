@@ -78,7 +78,6 @@ const ApplicationsPage = () => {
     return (
         <div className="page-stack">
             <section className="subpage-header">
-                <p className="eyebrow">Application Tracker</p>
                 <h1>Track every application stage</h1>
                 <p>Review your submissions and update each role to reflect your latest hiring progress.</p>
                 <div className="hero-actions">

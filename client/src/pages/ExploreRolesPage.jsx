@@ -112,7 +112,6 @@ const ExploreRolesPage = () => {
     return (
         <div className="page-stack">
             <section className="hero-panel explore-hero-panel">
-                <p className="eyebrow">Explore Marketplace</p>
                 <h1>Explore curated roles across high-growth teams.</h1>
                 <p className="hero-copy">
                     Browse a larger opportunity catalog with role intelligence, location coverage,

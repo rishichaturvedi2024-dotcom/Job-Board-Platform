@@ -1,11 +1,12 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 
 const JobCard = ({ job, onSave }) => {
+    const [saved, setSaved] = useState(false);
+
     const handleSave = () => {
-        if (onSave) {
-            onSave(job.id);
-        }
+        onSave(job.id);
+        setSaved(true);
     };
 
     return (
@@ -21,7 +22,11 @@ const JobCard = ({ job, onSave }) => {
 
             <div className="job-actions">
                 <Link className="btn btn-ghost" to={`/job/${job.id}`}>View Details</Link>
-                {onSave && <button onClick={handleSave} className="btn btn-primary">Save Job</button>}
+                {onSave && (
+                    <button onClick={handleSave} disabled={saved} className="btn btn-primary">
+                        {saved ? 'Saved' : 'Save Job'}
+                    </button>
+                )}
             </div>
         </article>
     );

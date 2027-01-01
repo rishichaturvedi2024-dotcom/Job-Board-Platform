@@ -49,7 +49,6 @@ const JobDetailsPage = () => {
     return (
         <div className="page-stack">
             <section className="subpage-header">
-                <p className="eyebrow">Role Overview</p>
                 <h1>{job.title}</h1>
                 <p>{job.company} • {job.location} • {job.jobType}</p>
             </section>

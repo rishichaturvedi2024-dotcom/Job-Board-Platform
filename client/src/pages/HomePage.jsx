@@ -101,7 +101,6 @@ const HomePage = () => {
     return (
         <div className="page-stack">
             <section className="hero-panel">
-                <p className="eyebrow">Curated Career Board</p>
                 <h1>Build your next chapter with teams worth joining.</h1>
                 <p className="hero-copy">
                     Discover high-intent openings across product, engineering, and design.
@@ -122,6 +121,7 @@ const HomePage = () => {
                         <button
                             type="button"
                             className={`btn btn-ghost mode-chip ${openRoleMode === MODE_PRIORITY ? 'mode-chip-active' : ''}`}
+                            aria-pressed={openRoleMode === MODE_PRIORITY}
                             onClick={() => handleModeChange(MODE_PRIORITY)}
                         >
                             Priority Full-Time
@@ -129,6 +129,7 @@ const HomePage = () => {
                         <button
                             type="button"
                             className={`btn btn-ghost mode-chip ${openRoleMode === MODE_REMOTE ? 'mode-chip-active' : ''}`}
+                            aria-pressed={openRoleMode === MODE_REMOTE}
                             onClick={() => handleModeChange(MODE_REMOTE)}
                         >
                             Remote First
@@ -136,6 +137,7 @@ const HomePage = () => {
                         <button
                             type="button"
                             className={`btn btn-ghost mode-chip ${openRoleMode === MODE_FRESH ? 'mode-chip-active' : ''}`}
+                            aria-pressed={openRoleMode === MODE_FRESH}
                             onClick={() => handleModeChange(MODE_FRESH)}
                         >
                             Fresh 14 Days

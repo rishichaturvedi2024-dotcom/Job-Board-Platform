@@ -49,7 +49,6 @@ const SavedJobsPage = () => {
     return (
         <div className="page-stack">
             <section className="subpage-header">
-                <p className="eyebrow">Saved Collection</p>
                 <h1>Your Shortlist</h1>
                 <p>Track promising opportunities and revisit them any time.</p>
                 <div className="hero-actions">
